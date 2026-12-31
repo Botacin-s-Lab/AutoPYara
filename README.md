@@ -20,7 +20,7 @@ This repository lets you:
 > Clustering."* To appear, ACSAC 2026.
 > (\*Equal contribution. BibTeX citation: `metadata.toml`, field `citation`.)
 >
-> **Badges sought:** Available, Functional, Reproduced
+> **Badges:**  Available, Functional, Reproduced
 
 ---
 
@@ -273,20 +273,26 @@ results/                everything the claims generate (not tracked in git)
   `artifact/plots/run_all_plots.py`.
 
 ---
+## 📄 Citation
 
-## 8. Contact
+**AutoPYara has been accepted at ACSAC 2026.** [Read the paper (PDF)](docs/paper/AutoPYara_ACSAC2026.pdf). If you use AutoPYara in academic work, please cite:
 
-Authors (Texas A&M University), in citation order:
+> Mabon Ninan, Nhat Minh Nguyen, Soumyajyoti Dutta, Sidharth Anil, and Marcus Botacin.
+> "AutoPYara: Next-Gen YARA Rule Generator for Malware Family Clustering." Annual Computer Security Applications Conference (ACSAC), 2026. arXiv:2611.08608.
+> Texas A&M University — {ninanmm, nmnguy29, soumyajyoti1998, sid.anil, botacin}@tamu.edu
 
-| Name | Email |
-| --- | --- |
-| Mabon Ninan\* | ninanmm@tamu.edu |
-| Nhat Minh Nguyen\* | nmnguy29@tamu.edu |
-| Soumyajyoti Dutta | soumyajyoti1998@tamu.edu |
-| Sidharth Anil | sid.anil@tamu.edu |
-| Marcus Botacin | botacin@tamu.edu |
-
-\* Equal contribution.
+```bibtex
+@misc{ninan2026autopyaranextgenyararule,
+  title         = {AutoPYara: Next-Gen YARA Rule Generator for Malware Family Clustering},
+  author        = {Ninan, Mabon and Nguyen, Nhat Minh and Dutta, Soumyajyoti
+                   and Anil, Sidharth and Botacin, Marcus},
+  year          = {2026},
+  eprint        = {2611.08608},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CR},
+  url           = {https://arxiv.org/abs/2611.08608}
+}
+```
 
 **Corresponding author:** Mabon Ninan — ninanmm@tamu.edu
 **Found a bug or have a question?** Open an issue: <https://github.com/Botacin-s-Lab/AutoPYara/issues>
